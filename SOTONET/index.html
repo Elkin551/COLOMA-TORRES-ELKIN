@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SOTONET - Internet de Alta Velocidad</title>
+    <link rel="stylesheet" href="css/estilos.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <div class="navbar-content">
+            <div class="logo">
+                <i class="fas fa-wifi"></i>
+                <span>SOTONET</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#planes">Planes</a></li>
+                <li><a href="#beneficios">Beneficios</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <header id="inicio" class="hero">
+        <div class="hero-content">
+            <h1 class="titulo-principal">
+                <span class="texto-animado">SOTONET</span>
+            </h1>
+            <p class="subtitulo">Internet de Alta Velocidad para tu Hogar</p>
+            <p class="descripcion">Experimenta la velocidad y confiabilidad que mereces</p>
+            
+            <div class="botones-hero">
+                <a href="#planes" class="btn btn-principal">
+                    <i class="fas fa-rocket"></i> Ver Planes
+                </a>
+                <a href="#contacto" class="btn btn-secundario">
+                    <i class="fas fa-phone"></i> Contáctanos
+                </a>
+            </div>
+
+            <div class="velocimetro">
+                <div class="aguja" id="aguja"></div>
+                <div class="marcas">
+                    <span>0</span>
+                    <span>80</span>
+                    <span>120</span>
+                    <span>150+</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="fondo-animado">
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+        </div>
+    </header>
+
+    <!-- ESTADÍSTICAS -->
+    <section class="estadisticas">
+        <div class="stat">
+            <h3>50,000+</h3>
+            <p>Clientes Satisfechos</p>
+        </div>
+        <div class="stat">
+            <h3>99.9%</h3>
+            <p>Disponibilidad</p>
+        </div>
+        <div class="stat">
+            <h3>24/7</h3>
+            <p>Soporte Técnico</p>
+        </div>
+        <div class="stat">
+            <h3>150 Mbps</h3>
+            <p>Velocidad Máxima</p>
+        </div>
+    </section>
+
+    <!-- PLANES -->
+    <section id="planes" class="planes">
+        <div class="planes-header">
+            <h2>Nuestros Planes</h2>
+            <p>Elige el plan perfecto para ti</p>
+        </div>
+
+        <div class="contenedor-planes">
+
+            <!-- PLAN 1 -->
+            <div class="plan-card">
+                <div class="plan-badge">Básico</div>
+                <div class="plan-icon">
+                    <i class="fas fa-home"></i>
+                </div>
+                <h3>PLAN BÁSICO</h3>
+                <div class="velocidad">80 Mbps</div>
+                <div class="precio">
+                    <span class="simbolo">$</span>
+                    <span class="numero">20</span>
+                    <span class="periodo">/mes</span>
+                </div>
+
+                <ul class="caracteristicas">
+                    <li><i class="fas fa-check"></i> Fibra Óptica</li>
+                    <li><i class="fas fa-check"></i> Streaming HD</li>
+                    <li><i class="fas fa-check"></i> 1 Dispositivo Principal</li>
+                    <li><i class="fas fa-check"></i> Soporte 24/7</li>
+                    <li><i class="fas fa-times"></i> Gaming Online</li>
+                </ul>
+
+                <button class="btn-plan" onclick="mostrarDetalles('básico')">Contratar Ahora</button>
+                <p class="instalacion">Instalación GRATIS</p>
+            </div>
+
+            <!-- PLAN 2 -->
+            <div class="plan-card destacado">
+                <div class="plan-badge">Más Popular</div>
+                <div class="cinta-descuento">-15%</div>
+                <div class="plan-icon">
+                    <i class="fas fa-users"></i>
+                </div>
+                <h3>PLAN FAMILIAR</h3>
+                <div class="velocidad">120 Mbps</div>
+                <div class="precio">
+                    <span class="simbolo">$</span>
+                    <span class="numero">25</span>
+                    <span class="periodo">/mes</span>
+                </div>
+
+                <ul class="caracteristicas">
+                    <li><i class="fas fa-check"></i> Fibra Óptica Ultra</li>
+                    <li><i class="fas fa-check"></i> Streaming Full HD</li>
+                    <li><i class="fas fa-check"></i> 5 Dispositivos</li>
+                    <li><i class="fas fa-check"></i> Soporte Prioritario</li>
+                    <li><i class="fas fa-check"></i> Gaming Online</li>
+                </ul>
+
+                <button class="btn-plan" onclick="mostrarDetalles('familiar')">Contratar Ahora</button>
+                <p class="instalacion">Instalación GRATIS + Router Premium</p>
+            </div>
+
+            <!-- PLAN 3 -->
+            <div class="plan-card">
+                <div class="plan-badge">Premium</div>
+                <div class="plan-icon">
+                    <i class="fas fa-crown"></i>
+                </div>
+                <h3>PLAN PREMIUM</h3>
+                <div class="velocidad">150 Mbps</div>
+                <div class="precio">
+                    <span class="simbolo">$</span>
+                    <span class="numero">30</span>
+                    <span class="periodo">/mes</span>
+                </div>
+
+                <ul class="caracteristicas">
+                    <li><i class="fas fa-check"></i> Fibra Óptica Ultra+</li>
+                    <li><i class="fas fa-check"></i> Streaming 4K</li>
+                    <li><i class="fas fa-check"></i> Dispositivos Ilimitados</li>
+                    <li><i class="fas fa-check"></i> Soporte VIP</li>
+                    <li><i class="fas fa-check"></i> Gaming Pro</li>
+                </ul>
+
+                <button class="btn-plan" onclick="mostrarDetalles('premium')">Contratar Ahora</button>
+                <p class="instalacion">Instalación GRATIS + Router Gaming</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- BENEFICIOS -->
+    <section id="beneficios" class="beneficios">
+        <h2>¿Por qué elegir SOTONET?</h2>
+        
+        <div class="beneficios-grid">
+            <div class="beneficio-card">
+                <div class="beneficio-icon">⚡</div>
+                <h3>Internet Rápido</h3>
+                <p>Velocidades de hasta 150 Mbps para una experiencia sin interrupciones</p>
+            </div>
+
+            <div class="beneficio-card">
+                <div class="beneficio-icon">📡</div>
+                <h3>Fibra Óptica</h3>
+                <p>Tecnología de punta con fibra óptica de última generación</p>
+            </div>
+
+            <div class="beneficio-card">
+                <div class="beneficio-icon">🛠</div>
+                <h3>Soporte 24/7</h3>
+                <p>Equipo técnico disponible en todo momento para ayudarte</p>
+            </div>
+
+            <div class="beneficio-card">
+                <div class="beneficio-icon">🌍</div>
+                <h3>Amplia Cobertura</h3>
+                <p>Llega a múltiples zonas de Guayaquil y alrededores</p>
+            </div>
+
+            <div class="beneficio-card">
+                <div class="beneficio-icon">🔒</div>
+                <h3>Seguridad</h3>
+                <p>Red protegida con tecnología de encriptación avanzada</p>
+            </div>
+
+            <div class="beneficio-card">
+                <div class="beneficio-icon">💰</div>
+                <h3>Mejor Precio</h3>
+                <p>Precios competitivos sin comprometer la calidad</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- COMPARATIVA -->
+    <section class="comparativa">
+        <h2>Comparativa de Planes</h2>
+        <table class="tabla-comparativa">
+            <thead>
+                <tr>
+                    <th>Característica</th>
+                    <th>Básico</th>
+                    <th>Familiar</th>
+                    <th>Premium</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Velocidad</td>
+                    <td>80 Mbps</td>
+                    <td>120 Mbps</td>
+                    <td>150 Mbps</td>
+                </tr>
+                <tr>
+                    <td>Dispositivos</td>
+                    <td>1</td>
+                    <td>5</td>
+                    <td>Ilimitados</td>
+                </tr>
+                <tr>
+                    <td>Streaming</td>
+                    <td>HD</td>
+                    <td>Full HD</td>
+                    <td>4K</td>
+                </tr>
+                <tr>
+                    <td>Gaming</td>
+                    <td>❌</td>
+                    <td>✅</td>
+                    <td>✅ Pro</td>
+                </tr>
+                <tr>
+                    <td>Soporte</td>
+                    <td>24/7</td>
+                    <td>Prioritario</td>
+                    <td>VIP</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <!-- TESTIMONIOS -->
+    <section class="testimonios">
+        <h2>Lo que dicen nuestros clientes</h2>
+        
+        <div class="testimonios-container">
+            <div class="testimonial">
+                <div class="stars">⭐⭐⭐⭐⭐</div>
+                <p>"La mejor decisión que tomé. Internet rápido y confiable."</p>
+                <div class="autor">
+                    <strong>Carlos M.</strong>
+                    <span>Cliente desde 2021</span>
+                </div>
+            </div>
+
+            <div class="testimonial">
+                <div class="stars">⭐⭐⭐⭐⭐</div>
+                <p>"El soporte técnico es excelente, muy profesionales."</p>
+                <div class="autor">
+                    <strong>María L.</strong>
+                    <span>Cliente desde 2022</span>
+                </div>
+            </div>
+
+            <div class="testimonial">
+                <div class="stars">⭐⭐⭐⭐⭐</div>
+                <p>"No hay caídas, internet estable 24/7. Muy recomendado."</p>
+                <div class="autor">
+                    <strong>Juan R.</strong>
+                    <span>Cliente desde 2023</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN DE VIDEO NUEVA -->
+    <section class="video-section">
+        <h2>Conoce Nuestro Servicio</h2>
+        <div class="video-container">
+            <iframe width="100%" height="600"
+                src="https://www.youtube.com/embed/QW38ojDjP8U"
+                title="Video SOTONET"
+                frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                allowfullscreen>
+            </iframe>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer id="contacto" class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>📞 Teléfono</h3>
+                <p>0999999999</p>
+                <p class="texto-pequeño">Disponible 24/7</p>
+            </div>
+
+            <div class="footer-section">
+                <h3>📍 Ubicación</h3>
+                <p>Guayaquil - Ecuador</p>
+                <p class="texto-pequeño">Varias sucursales</p>
+            </div>
+
+            <div class="footer-section">
+                <h3>✉️ Email</h3>
+                <p>info@sotonet.com</p>
+                <p class="texto-pequeño">Respuesta en 24 horas</p>
+            </div>
+
+            <div class="footer-section">
+                <h3>🌐 Redes Sociales</h3>
+                <div class="social-links">
+                    <a href="#" class="social-icon">f</a>
+                    <a href="#" class="social-icon">t</a>
+                    <a href="#" class="social-icon">i</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2024 SOTONET. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+    <!-- BOTÓN WHATSAPP FLOTANTE -->
+    <a href="https://wa.me/593999999999"
+       class="whatsapp-btn"
+       target="_blank"
+       title="Contáctanos por WhatsApp">
+       <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- CHATBOT -->
+    <div class="chat-widget" id="chatWidget">
+        <div class="chat-header" onclick="toggleChat()">
+            <h4>💬 Asistente SOTONET</h4>
+            <span class="chat-toggle">−</span>
+        </div>
+
+        <div class="chat-body">
+            <div class="mensajes" id="mensajes">
+                <div class="mensaje-bot">
+                    <p>¡Hola! 👋 Soy el asistente de SOTONET. ¿En qué puedo ayudarte?</p>
+                </div>
+            </div>
+
+            <div class="chat-input-area">
+                <input type="text"
+                       id="pregunta"
+                       placeholder="Escribe tu pregunta..."
+                       onkeypress="if(event.key==='Enter') responder()">
+                <button onclick="responder()" class="btn-enviar">
+                    <i class="fas fa-paper-plane"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- MODAL DE DETALLES -->
+    <div id="modalDetalles" class="modal">
+        <div class="modal-content">
+            <span class="cerrar" onclick="cerrarModal()">&times;</span>
+            <h2 id="modalTitulo"></h2>
+            <div id="modalCuerpo"></div>
+            <button class="btn btn-principal" onclick="contratar()">
+                Contratar Ahora
+            </button>
+        </div>
+    </div>
+
+    
+<!-- SCRIPTS -->
+    <script type="module" src="js/firebase-config.js"></script>
+    <script type="module" src="js/soporte-mejorado.js"></script>
+    <script type="module" src="js/chatbot.js"></script>
+</body>
+
+</html>
